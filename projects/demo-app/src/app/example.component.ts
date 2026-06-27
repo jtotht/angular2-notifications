@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { FormBuilder, FormGroup } from '@angular/forms';
-import { NotificationsService } from 'angular2-notifications';
+import { NotificationAnimationType, NotificationsService } from 'angular2-notifications';
 
 @Component({
   selector: 'example',
@@ -50,7 +50,7 @@ import { NotificationsService } from 'angular2-notifications';
             <svg height="12" width="12" fill="#cccccc" viewBox="520 2957 10 5"><path d="M520 2957l5 5 5-5z"/></svg>
           </div>
         </label>
-      </div>      
+      </div>
 
       <p class="field-label">Show progress bar?</p>
       <div class="field">
@@ -109,7 +109,7 @@ export class ExampleComponent implements OnInit {
   form: FormGroup;
 
   types = ['alert', 'error', 'info', 'warn', 'success'];
-	animationTypes = ['fromRight', 'fromLeft', 'scale', 'rotate'];
+  animationTypes = Object.values(NotificationAnimationType);
 
   ngOnInit() {
 		this.form = this._fb.group({
