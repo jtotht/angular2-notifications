@@ -7,7 +7,7 @@
     margin-bottom: 10px;
     color: #fff;
     cursor: pointer;
-    transition: all 0.5s;
+    transition: all 0.5s ease-in-out;
     min-height: 70px;
 }
 
@@ -105,3 +105,105 @@
 .simple-notification.warn div .sn-title,
 .simple-notification.warn div .sn-content,
 .simple-notification.warn div .sn-html { color: #444; }
+
+.simple-notification.animate-fade {
+    opacity: 0;
+}
+.simple-notification.animate-state-fade {
+    opacity: 1;
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-fadeOut {
+    opacity: 0;
+    transition-duration: 300ms;
+}
+
+.simple-notification.animate-fromTop {
+    opacity: 0;
+    transform: translateY(-5%);
+}
+.simple-notification.animate-state-fromTop {
+    opacity: 1;
+    transform: translateY(0);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-fromTopOut {
+    opacity: 0;
+    transform: translateY(5%);
+    transition-duration: 300ms;
+}
+
+.simple-notification.animate-fromRight {
+    opacity: 0;
+    transform: translateX(5%);
+}
+.simple-notification.animate-state-fromRight {
+    opacity: 1;
+    transform: translateX(0);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-fromRightOut {
+    opacity: 0;
+    transform: translateX(-5%);
+    transition-duration: 300ms;
+}
+
+.simple-notification.animate-fromBottom {
+    opacity: 0;
+    transform: translateY(5%);
+}
+.simple-notification.animate-state-fromBottom {
+    opacity: 1;
+    transform: translateY(0);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-fromBottomOut {
+    opacity: 0;
+    transform: translateY(-5%);
+    transition-duration: 300ms;
+}
+
+.simple-notification.animate-fromLeft {
+    opacity: 0;
+    transform: translateX(-5%);
+}
+.simple-notification.animate-state-fromLeft {
+    opacity: 1;
+    transform: translateX(0);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-fromLeftOut {
+    opacity: 0;
+    transform: translateX(5%);
+    transition-duration: 300ms;
+}
+
+.simple-notification.animate-scale {
+    opacity: 0;
+    transform: scale(0);
+}
+.simple-notification.animate-state-scale {
+    opacity: 1;
+    transform: scale(1);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-scaleOut {
+    opacity: 0;
+    transform: scale(0);
+    transition-duration: 400ms;
+}
+
+.simple-notification.animate-rotate {
+    opacity: 0;
+    transform: rotate(5deg);
+}
+.simple-notification.animate-state-rotate {
+    opacity: 1;
+    transform: rotate(0);
+    transition-duration: 400ms;
+}
+.simple-notification.animate-state-rotateOut {
+    opacity: 0;
+    transform: rotate(-5deg);
+    transition-duration: 400ms;
+}

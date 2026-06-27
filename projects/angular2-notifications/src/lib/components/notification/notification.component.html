@@ -1,7 +1,6 @@
 <div class="simple-notification"
-     [@enterLeave]="item.state"
      (click)="onClick($event)"
-     [class]="theClass"
+     class="{{theClass ?? ''}} {{animate ? 'animate-' + animate : ''}} {{item.state ? 'animate-state-' + item.state : ''}}"
      [ngClass]="{
             'alert': item.type === 'alert',
             'error': item.type === 'error',
